@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.aizona/directory",
+  "title": "AIZona",
+  "description": "Free, read-only Arizona ROC licensed-contractor directory for AI assistants.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aizona.ai/for-ai",
+  "repository": {
+    "url": "https://github.com/ai-zona/aizona-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aizona.ai/mcp"
+    }
+  ]
+}
